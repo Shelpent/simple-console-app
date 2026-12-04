@@ -14,6 +14,7 @@ Array Sorting — генерация массива случайных чисе�
 
 Exit — выход из программы.
 
+
 Функциональность
 
 1. Guess the Answer
@@ -52,7 +53,8 @@ Shaker Sort (Шейкерная сортировка) — двунаправле
 
 Отображается время сортировки в миллисекундах.
 
-Technologies
+
+Технологический стэк
 
 C#
 
@@ -62,11 +64,12 @@ System.Diagnostics
 
 System
 
-How to Run
+
+Как запустить
 
 Clone the repository:
 
-git clone https://github.com/USERNAME/REPOSITORY-NAME.git
+git clone https://github.com/shelpent/simple-console-app.git
 
 Open the project in Visual Studio or VS Code.
 
@@ -76,10 +79,6 @@ dotnet run
 
 Project Structure
 
-Lab3/
-│
-├── Program.cs
-└── README.md
 
 Author
 
