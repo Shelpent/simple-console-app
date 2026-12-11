@@ -1,0 +1,47 @@
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\obj\Debug\net10.0\по методам.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\obj\Debug\net10.0\по методам.AssemblyInfoInputs.cache
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\obj\Debug\net10.0\по методам.AssemblyInfo.cs
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\obj\Debug\net10.0\по методам.csproj.CoreCompileInputs.cache
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\bin\Debug\net10.0\по методам.exe
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\bin\Debug\net10.0\по методам.deps.json
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\bin\Debug\net10.0\по методам.runtimeconfig.json
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\bin\Debug\net10.0\по методам.dll
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\bin\Debug\net10.0\по методам.pdb
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\obj\Debug\net10.0\по методам.dll
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\obj\Debug\net10.0\refint\по методам.dll
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\obj\Debug\net10.0\по методам.pdb
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\obj\Debug\net10.0\по методам.genruntimeconfig.cache
+C:\Users\Ivand\OneDrive\Рабочий стол\по методам\obj\Debug\net10.0\ref\по методам.dll
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\bin\Debug\net10.0\по методам.exe
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\bin\Debug\net10.0\по методам.deps.json
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\bin\Debug\net10.0\по методам.runtimeconfig.json
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\bin\Debug\net10.0\по методам.dll
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\bin\Debug\net10.0\по методам.pdb
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.AssemblyInfoInputs.cache
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.AssemblyInfo.cs
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.csproj.CoreCompileInputs.cache
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.dll
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\refint\по методам.dll
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.pdb
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.genruntimeconfig.cache
+C:\Users\Ivand\Downloads\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\ref\по методам.dll
+C:\Users\Ivand\AppData\Local\Temp\lab3-build-verify\по методам.exe
+C:\Users\Ivand\AppData\Local\Temp\lab3-build-verify\по методам.deps.json
+C:\Users\Ivand\AppData\Local\Temp\lab3-build-verify\по методам.runtimeconfig.json
+C:\Users\Ivand\AppData\Local\Temp\lab3-build-verify\по методам.dll
+C:\Users\Ivand\AppData\Local\Temp\lab3-build-verify\по методам.pdb
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\bin\Debug\net10.0\по методам.exe
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\bin\Debug\net10.0\по методам.deps.json
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\bin\Debug\net10.0\по методам.runtimeconfig.json
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\bin\Debug\net10.0\по методам.dll
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\bin\Debug\net10.0\по методам.pdb
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.AssemblyInfoInputs.cache
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.AssemblyInfo.cs
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.csproj.CoreCompileInputs.cache
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.dll
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\refint\по методам.dll
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.pdb
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\по методам.genruntimeconfig.cache
+C:\Users\Ivan\Desktop\Лабы 1 курс\Лабораторные с#\лабораторная3Колчаковский\obj\Debug\net10.0\ref\по методам.dll
