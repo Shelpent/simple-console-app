@@ -16,7 +16,7 @@ Exit — выход из программы.
 
 ## Схема
 
-(diagram/mermaid-diagram)
+[Схема №1](diagram/mermaid-diagram)
 
 Функциональность:
 
